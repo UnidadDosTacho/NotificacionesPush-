@@ -1,88 +1,156 @@
-![Noti1](img/Noti1.png)
-![Noti2](img/Noti2.png)
-![Noti3](img/Noti3.png)
-![Noti4](img/Noti4.png)
-![Noti5](img/Noti5.png)
-![Noti6](img/Noti6.png)
-![Noti7](img/Noti7.png)
-![Noti8](img/Noti8.png)
-![Noti9](img/Noti9.png)
-![Noti10](img/Noti10.png)
-![Noti11](img/Noti11.png)
-![Noti12](img/Noti12.png)
-![Noti13](img/Noti13.png)
-![Noti14](img/Noti14.png)
-![Noti15](img/Noti15.png)
-![Noti16](img/Noti16.png)
-![Noti17](img/Noti17.png)
-![Noti18](img/Noti18.png)
-![Noti19](img/Noti19.png)
-![Noti20](img/Noti20.png)
-![Noti21](img/Noti21.png)
-![Noti22](img/Noti22.png)
-![Noti23](img/Noti23.png)
-![Noti24](img/Noti24.png)
-![Noti25](img/Noti25.png)
-![Noti26](img/Noti26.png)
-![Noti27](img/Noti27.png)
-![Noti28](img/Noti28.png)
-![Noti29](img/Noti29.png)
-![Noti30](img/Noti30.png)
-![Noti31](img/Noti31.png)
-![Noti32](img/Noti32.png)
-![Noti33](img/Noti33.png)
-![Noti34](img/Noti34.png)
-![Noti35](img/Noti35.png)
-![Noti36](img/Noti36.png)
-![Noti37](img/Noti37.png)
-![Noti38](img/Noti38.png)
-![Noti39](img/Noti39.png)
-![Noti40](img/Noti40.png)
-![Noti41](img/Noti41.png)
-![Noti42](img/Noti42.png)
-![Noti43](img/Noti43.png)
-![Noti44](img/Noti44.png)
-![Noti45](img/Noti45.png)
-![Noti46](img/Noti46.png)
-![Noti47](img/Noti47.png)
-![Noti48](img/Noti48.png)
-![Noti49](img/Noti49.png)
-![Noti50](img/Noti50.png)
-![Noti51](img/Noti51.png)
-![Noti52](img/Noti52.png)
-![Noti53](img/Noti53.png)
-![Noti54](img/Noti54.png)
-![Noti55](img/Noti55.png)
-![Noti56](img/Noti56.png)
-![Noti57](img/Noti57.png)
-![Noti58](img/Noti58.png)
-![Noti59](img/Noti59.png)
-![Noti60](img/Noti60.png)
-![Noti61](img/Noti61.png)
-![Noti62](img/Noti62.png)
-![Noti63](img/Noti63.png)
-![Noti64](img/Noti64.png)
-![Noti65](img/Noti65.png)
-![Noti66](img/Noti66.png)
-![Noti67](img/Noti67.png)
-![Noti68](img/Noti68.png)
-![Noti69](img/Noti69.png)
-![Noti70](img/Noti70.png)
-![Noti71](img/Noti71.png)
-![Noti72](img/Noti72.png)
-![Noti73](img/Noti73.png)
-![Noti74](img/Noti74.png)
-![Noti75](img/Noti75.png)
-![Noti76](img/Noti76.png)
-![Noti77](img/Noti77.png)
-![Noti78](img/Noti78.png)
-![Noti79](img/Noti79.png)
-![Noti80](img/Noti80.png)
-![Noti81](img/Noti81.png)
-![Noti82](img/Noti82.png)
-![Noti83](img/Noti83.png)
-![Noti84](img/Noti84.png)
-![Noti85](img/Noti85.png)
-![Noti86](img/Noti86.png)
-![Noti87](img/Noti87.png)
-![Noti88](img/Noti88.png)
+# Lotería Push
+
+
+**Autor:** LuisF
+
+
+### Ciclo 1 - Baraja y tablas
+
+Corresponde a la ronda 2 del manual. Comprueba las 54 cartas, la decisión de inclusión, la búsqueda por identificador, Fisher-Yates con semilla y tablas de 16 cartas distintas.
+
+#### Fase roja
+
+![Baraja en fase roja](docs/images/tdd/01-baraja-roja.png)
+
+#### Fase verde
+
+![Baraja en fase verde](docs/images/tdd/01-baraja-verde.png)
+
+### Ciclo 2 - Mensajes push correctos
+
+Corresponde a la ronda 3. Verifica destinos, datos convertidos a texto, TTL, prioridad, canales, colapso de mensajes y el límite de 4 KB.
+
+#### Fase roja
+
+![Mensajes en fase roja](docs/images/tdd/02-mensajes-roja.png)
+
+#### Fase verde
+
+![Mensajes en fase verde](docs/images/tdd/02-mensajes-verde.png)
+
+### Ciclo 3 - Sala, autorización y trampas
+
+Corresponde a la ronda 4. Prueba la unión de jugadores, nombres y destinos válidos, límite de participantes, mazo secreto, freno del cantor, reclamos y avisos personales de “casi”.
+
+#### Fase roja
+
+![Sala en fase roja](docs/images/tdd/03-sala-roja.png)
+
+#### Fase verde
+
+![Sala en fase verde](docs/images/tdd/03-sala-verde.png)
+
+### Ciclo 4 - Servidor HTTP seguro
+
+Corresponde a la ronda 5. Cubre el flujo HTTP completo, claves del cantor, códigos de error, recuperación del estado, tokens muertos, destinos FID, entradas inválidas y errores internos seguros.
+
+#### Fase roja
+
+![Servidor HTTP en fase roja](docs/images/tdd/04-servidor-http-roja.png)
+
+#### Fase verde
+
+![Servidor HTTP en fase verde](docs/images/tdd/04-servidor-http-verde.png)
+
+### Ciclo 5 - Eventos recibidos y patrones
+
+Corresponde a la ronda 6. Comprueba que los datos del push se analicen con desconfianza, que la sala se normalice y que filas, columnas, diagonales, esquinas, centro y tabla llena se detecten igual que en el servidor.
+
+#### Fase roja
+
+![Eventos y líneas en fase roja](docs/images/tdd/05-eventos-lineas-roja.png)
+
+#### Fase verde
+
+![Eventos y líneas en fase verde](docs/images/tdd/05-eventos-lineas-verde.png)
+
+### Ciclo 6 - Estado de la partida
+
+Verifica idempotencia, detección de huecos, lotes desordenados, cartas marcadas, habilitación del botón Lotería, ganador y avisos de “casi”.
+
+#### Fase roja
+
+![Partida en fase roja](docs/images/tdd/06-partida-roja.png)
+
+#### Fase verde
+
+![Partida en fase verde](docs/images/tdd/06-partida-verde.png)
+
+### Ciclo 7 - Puerto push y controlador
+
+Corresponde a las rondas 7 y 8. Verifica permisos, suscripción al tema, juego sin notificaciones, duplicados, huecos, sincronización, actualización del destino, restauración de sesión y salida segura.
+
+#### Fase roja
+
+![Controlador en fase roja](docs/images/tdd/07-controlador-roja.png)
+
+#### Fase verde
+
+![Controlador en fase verde](docs/images/tdd/07-controlador-verde.png)
+
+### Ciclo 8 - Pantalla del juego
+
+Corresponde a la ronda 9. Comprueba la sala, el estado de espera, la advertencia cuando no hay push, la tabla y la activación o bloqueo del botón Lotería.
+
+#### Fase roja
+
+![Pantalla en fase roja](docs/images/tdd/08-pantalla-roja.png)
+
+#### Fase verde
+
+![Pantalla en fase verde](docs/images/tdd/08-pantalla-verde.png)
+
+## Ejecuciones completas
+
+### Servidor: 61 pruebas
+
+![Ejecución completa del servidor](docs/images/tdd/09-servidor-61-pruebas.png)
+
+### Aplicación: 52 pruebas
+
+![Ejecución completa de Flutter](docs/images/tdd/10-app-52-pruebas.png)
+
+## Ejecutar localmente
+
+### 1. Iniciar el servidor
+
+Desde la raíz del proyecto:
+
+```powershell
+cd server
+npm.cmd test
+node servidor.js
+```
+
+El servidor queda disponible en `http://localhost:8080`. Sin credenciales Firebase, los envíos push se simulan en la consola.
+
+### 2. Ejecutar la aplicación
+
+En otra terminal:
+
+```powershell
+flutter pub get
+flutter analyze
+flutter test
+flutter run --dart-define=SERVIDOR=http://10.0.2.2:8080
+```
+
+`10.0.2.2` es la computadora anfitriona vista desde el emulador Android. En un teléfono real debe utilizarse la IP local de la computadora.
+
+## Firebase opcional
+
+La app funciona sin Firebase mediante `PuertoSinFirebase`. Para activar notificaciones reales:
+
+```powershell
+firebase login
+dart pub global activate flutterfire_cli
+flutterfire configure
+```
+
+La cuenta de servicio de Firebase pertenece únicamente al servidor. Nunca debe incluirse dentro de la app, GitHub, capturas o mensajes.
+
+## Aplicación terminada
+
+<p align="center">
+  <img src="docs/images/tdd/app-final.png" alt="Lotería Push ejecutándose en Android" width="360">
+</p>
